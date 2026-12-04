@@ -1,0 +1,24 @@
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Tests et couverture
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environnements et éditeurs
+.env
+.vscode/
+.idea/
+
+# Système
+.DS_Store
+Thumbs.db

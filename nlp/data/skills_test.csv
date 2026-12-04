@@ -1,0 +1,31 @@
+skill_id,canonical_label,aliases
+SK001,Apprentissage automatique,machine learning;ML
+SK002,Analyse de données,data analysis;analyse data
+SK003,Python,python programming;langage Python
+SK004,SQL,structured query language;SQL language
+SK005,Deep Learning,apprentissage profond;DL
+SK006,Data Science,science des données;data scientist
+SK007,Data Engineering,ingénierie des données;data engineer
+SK008,Data Visualization,visualisation des données;data viz
+SK009,Power BI,Microsoft Power BI;PowerBI
+SK010,Tableau,Tableau Software;Tableau Desktop
+SK011,Microsoft Excel,Excel;MS Excel
+SK012,Pandas,Python Pandas;library Pandas
+SK013,NumPy,Numeric Python;library NumPy
+SK014,Scikit-learn,sklearn;scikit learn
+SK015,Traitement du langage naturel,natural language processing;NLP
+SK016,Computer Vision,vision par ordinateur;CV
+SK017,Statistiques,statistics;analyse statistique
+SK018,TensorFlow,Tensor Flow;TF
+SK019,PyTorch,Torch;Python PyTorch
+SK020,Apache Spark,Spark;PySpark
+SK021,ETL,extract transform load;extraction transformation chargement
+SK022,Data Warehousing,entrepôt de données;data warehouse
+SK023,PostgreSQL,Postgres;Postgre SQL
+SK024,MySQL,My SQL;MySQL database
+SK025,MongoDB,Mongo database;Mongo
+SK026,JavaScript,JS;Java Script
+SK027,TypeScript,TS;Type Script
+SK028,HTML,HyperText Markup Language;HTML5
+SK029,CSS,Cascading Style Sheets;CSS3
+SK030,React,React.js;ReactJS
